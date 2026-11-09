@@ -218,3 +218,30 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific rules
+
+# Project data (managed with DVC)
+data/raw/*
+!data/raw/*.dvc
+!data/raw/.gitignore
+!data/raw/.gitkeep
+
+data/interim/*
+!data/interim/*.dvc
+!data/interim/.gitignore
+!data/interim/.gitkeep
+
+data/processed/*
+!data/processed/*.dvc
+!data/processed/.gitignore
+!data/processed/.gitkeep
+
+# MLflow local tracking data
+mlruns/
+mlartifacts/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
