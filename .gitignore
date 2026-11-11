@@ -222,15 +222,6 @@ __marimo__/
 # Project-specific rules
 
 # Project data (managed with DVC)
-data/raw/*
-!data/raw/*.dvc
-!data/raw/.gitignore
-!data/raw/.gitkeep
-
-data/interim/*
-!data/interim/*.dvc
-!data/interim/.gitignore
-!data/interim/.gitkeep
 
 data/processed/*
 !data/processed/*.dvc
