@@ -1,0 +1,5 @@
+outs:
+- md5: 685b7ddb60f292cdc7f5e4f0192ff2a1
+  size: 195171
+  hash: md5
+  path: telco-customer-churn-cleaned.parquet
